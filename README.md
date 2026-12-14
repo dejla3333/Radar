@@ -109,7 +109,4 @@ All component grounds must share a common GND.
 - Arduino IDE
 - Processing 4
 - Arduino Servo Library
-- Processing Serial Library
-=======
-# Radar
->>>>>>> c995ecd3745a70397cda2c47b5a3f092a7d0d183
+- Processing Serial Librar
