@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # SMART ARDUINO RADAR SYSTEM
 
@@ -109,3 +110,6 @@ All component grounds must share a common GND.
 - Processing 4
 - Arduino Servo Library
 - Processing Serial Library
+=======
+# Radar
+>>>>>>> c995ecd3745a70397cda2c47b5a3f092a7d0d183
